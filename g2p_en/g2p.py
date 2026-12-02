@@ -158,7 +158,10 @@ class G2p(object):
 
         # tokenization
         words = word_tokenize(text)
-        tokens = pos_tag(words)  # tuples of (word, tag)
+        if any(word in self.homograph2features for word in words):
+            tokens = pos_tag(words)  # tuples of (word, tag)
+        else:
+            tokens = ((word, "") for word in words)
 
         # steps
         prons = []
