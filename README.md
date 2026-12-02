@@ -39,7 +39,6 @@ In this project, we employ a deep learning seq2seq framework based on TensorFlow
 * nltk >= 3.2.4
 * python -m nltk.downloader "averaged_perceptron_tagger" "cmudict"
 * inflect >= 0.3.1
-* Distance >= 0.1.3
 
 ## Installation
 
