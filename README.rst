@@ -53,7 +53,6 @@ Dependencies
 -  nltk >= 3.2.4
 -  python -m nltk.downloader "averaged\_perceptron\_tagger" "cmudict"
 -  inflect >= 0.3.1
--  Distance >= 0.1.3
 
 Installation
 ------------
